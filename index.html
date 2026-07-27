@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тихий Берег — кемпинг у озера в Ленинградской области</title>
+<meta name="description" content="Кемпинг «Тихий Берег»: места под палатки, глэмпинг-домики, стоянка для кемперов, баня и мангальные зоны на берегу озера в Приозерском районе. 110 км от Санкт-Петербурга.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo">Тихий <span>Берег</span></a>
+    <nav class="nav" id="nav">
+      <a href="#advantages">Почему мы</a>
+      <a href="#services">Услуги</a>
+      <a href="#prices">Цены</a>
+      <a href="#process">Как забронировать</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <a href="tel:+79001234567" class="header__phone">+7 (900) 123-45-67</a>
+      <a href="#form" class="btn btn--primary">Забронировать</a>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow">Приозерский район · Ленинградская область</p>
+        <h1>Кемпинг на берегу озера в сосновом лесу, в 110 км от Петербурга</h1>
+        <p class="hero__lead">Место под палатку, тёплый глэмпинг-домик или стоянка для кемпера — выбирайте формат отдыха. Баня, мангальные зоны, прокат лодок и чистый воздух без городского шума.</p>
+        <div class="hero__cta">
+          <a href="#form" class="btn btn--primary btn--lg">Забронировать место</a>
+          <a href="#prices" class="btn btn--ghost btn--lg">Смотреть цены</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num" data-target="8">0</span><span class="stat__suffix">лет</span>
+            <span class="stat__label">принимаем гостей</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-target="12">0</span><span class="stat__suffix">шт</span>
+            <span class="stat__label">глэмпинг-домиков</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-target="3000">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">гостей за сезон</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-target="400">0</span><span class="stat__suffix">м</span>
+            <span class="stat__label">береговой линии</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__card">
+        <div class="hero__card-badge">Свободные места на выходные</div>
+        <h3>Быстрая заявка на бронь</h3>
+        <p>Оставьте телефон — перезвоним в течение 15 минут и подберём формат отдыха под ваш бюджет.</p>
+        <ul class="hero__card-list">
+          <li>Заезд от 700 ₽/сутки за место под палатку</li>
+          <li>Скидка 10% при заезде от 3 суток</li>
+          <li>Электричество, душ и туалет на территории</li>
+        </ul>
+        <a href="#form" class="btn btn--primary btn--block">Оставить заявку</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРЕИМУЩЕСТВА -->
+  <section class="section" id="advantages">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Почему выбирают нас</p>
+      <h2 class="section__title section__title--center">Отдых без компромиссов между дикой природой и комфортом</h2>
+      <div class="grid grid--3 adv-grid">
+        <div class="adv">
+          <div class="adv__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 5 14h4l-3 8 12-14h-5l3-6z"/></svg>
+          </div>
+          <h3>Сосновый бор и озеро</h3>
+          <p>Территория расположена в лесу с прямым выходом к чистому озеру — без городского шума и толпы отдыхающих.</p>
+        </div>
+        <div class="adv">
+          <div class="adv__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M4 12a8 8 0 0 1 16 0M4 12v6h16v-6"/></svg>
+          </div>
+          <h3>Комфорт на территории</h3>
+          <p>Тёплый душ, чистые туалеты, розетки на стоянках и питьевая вода — не нужно жертвовать бытом ради природы.</p>
+        </div>
+        <div class="adv">
+          <div class="adv__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          </div>
+          <h3>Охрана круглосуточно</h3>
+          <p>Территория огорожена, на въезде шлагбаум и охрана — за вещи и машину можно не переживать даже ночью.</p>
+        </div>
+        <div class="adv">
+          <div class="adv__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v8M8 6l4-4 4 4M5 14c0 4 3 8 7 8s7-4 7-8"/></svg>
+          </div>
+          <h3>Мангальные зоны у каждого места</h3>
+          <p>Дрова и уголь продаются на месте, деревянные настилы и лавки — готовим ужин, не выискивая площадку.</p>
+        </div>
+        <div class="adv">
+          <div class="adv__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12c4-6 16-6 20 0M5 15c3-3.5 11-3.5 14 0M9 18c1.5-1.5 4.5-1.5 6 0"/><circle cx="12" cy="20" r="1"/></svg>
+          </div>
+          <h3>Wi-Fi в общей зоне</h3>
+          <p>Интернет работает у ресепшена и в зоне кафе — можно остаться на связи, не отвлекаясь от отдыха у палатки.</p>
+        </div>
+        <div class="adv">
+          <div class="adv__icon">
+            <svg width="28" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="10" rx="2"/><circle cx="7.5" cy="17" r="1.5"/><circle cx="16.5" cy="17" r="1.5"/></svg>
+          </div>
+          <h3>Парковка у стоянки</h3>
+          <p>Машину можно оставить прямо рядом с палаткой или домиком — не нужно таскать вещи через всю территорию.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ -->
+  <section class="section section--muted" id="services">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Форматы отдыха</p>
+      <h2 class="section__title section__title--center">Услуги кемпинга</h2>
+      <div class="grid grid--4 srv-grid">
+        <div class="srv">
+          <div class="srv__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20h18M5 20 12 4l7 16M9 20l3-7 3 7"/></svg>
+          </div>
+          <h3>Место под палатку</h3>
+          <p>Ровная площадка с настилом, рядом мангальная зона и подъезд для машины.</p>
+          <span class="srv__price">от 700 ₽/сутки</span>
+        </div>
+        <div class="srv">
+          <div class="srv__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21V10l8-6 8 6v11M9 21v-6h6v6"/></svg>
+          </div>
+          <h3>Глэмпинг-домики</h3>
+          <p>Утеплённые домики на 2–4 человека с кроватями, освещением и обогревом.</p>
+          <span class="srv__price">от 3 500 ₽/сутки</span>
+        </div>
+        <div class="srv">
+          <div class="srv__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="9" width="15" height="8" rx="1.5"/><path d="M17 12h3l2 3v2h-5z"/><circle cx="7" cy="19" r="1.6"/><circle cx="17.5" cy="19" r="1.6"/></svg>
+          </div>
+          <h3>Кемперная стоянка</h3>
+          <p>Места для автодомов и трейлеров с подключением к электричеству и водой.</p>
+          <span class="srv__price">от 1 200 ₽/сутки</span>
+        </div>
+        <div class="srv">
+          <div class="srv__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2c2 3-1 4-1 7a3 3 0 0 0 6 0c0-1-1-2-1-3 2 2 3 4 3 6a6 6 0 1 1-12 0c0-3.5 3-6 5-10Z"/></svg>
+          </div>
+          <h3>Баня на дровах</h3>
+          <p>Классическая рубленая баня с купелью и предбанником для компании до 6 человек.</p>
+          <span class="srv__price">от 2 500 ₽/2 часа</span>
+        </div>
+        <div class="srv">
+          <div class="srv__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg>
+          </div>
+          <h3>Прокат снаряжения</h3>
+          <p>Палатки, спальники, коврики, посуда и фонари — если едете налегке.</p>
+          <span class="srv__price">от 300 ₽/сутки</span>
+        </div>
+        <div class="srv">
+          <div class="srv__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v8M8 6l4-4 4 4M4 14h16M6 14c0 4 2.5 8 6 8s6-4 6-8"/></svg>
+          </div>
+          <h3>Беседка с мангалом</h3>
+          <p>Крытая беседка на компанию до 10 человек с мангалом и большим столом.</p>
+          <span class="srv__price">от 1 500 ₽/сутки</span>
+        </div>
+        <div class="srv">
+          <div class="srv__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17c3-6 15-6 18 0M2 20c5-2 15-2 20 0"/><path d="M12 3v9"/></svg>
+          </div>
+          <h3>Прокат лодок и SUP</h3>
+          <p>Вёсельные лодки и SUP-борды с жилетами напрокат прямо с нашего пляжа.</p>
+          <span class="srv__price">от 600 ₽/2 часа</span>
+        </div>
+        <div class="srv">
+          <div class="srv__icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.2"/><path d="M5 21c0-4 3-6.5 7-6.5S19 17 19 21"/></svg>
+          </div>
+          <h3>Поход с егерем</h3>
+          <p>Прогулка по лесным тропам и сбор грибов/ягод в сезон с местным проводником.</p>
+          <span class="srv__price">от 3 000 ₽/группа</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРАЙС -->
+  <section class="section" id="prices">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Стоимость</p>
+      <h2 class="section__title section__title--center">Прайс-лист</h2>
+      <div class="price-table-wrap">
+        <table class="price-table">
+          <thead>
+            <tr><th>Услуга</th><th>Формат</th><th>Цена</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Место под палатку</td><td>без электричества, сутки</td><td>700 ₽</td></tr>
+            <tr><td>Место под палатку</td><td>с электричеством, сутки</td><td>900 ₽</td></tr>
+            <tr><td>Глэмпинг-домик</td><td>на 2 чел., сутки</td><td>3 500 ₽</td></tr>
+            <tr><td>Глэмпинг-домик</td><td>на 4 чел., сутки</td><td>4 900 ₽</td></tr>
+            <tr><td>Кемперная стоянка</td><td>авто/трейлер, сутки</td><td>1 200 ₽</td></tr>
+            <tr><td>Баня на дровах</td><td>2 часа, до 6 чел.</td><td>2 500 ₽</td></tr>
+            <tr><td>Беседка с мангалом</td><td>сутки</td><td>1 500 ₽</td></tr>
+            <tr><td>Прокат палатки (2-местная)</td><td>сутки</td><td>500 ₽</td></tr>
+            <tr><td>Прокат лодки / SUP-борда</td><td>2 часа</td><td>600 ₽</td></tr>
+            <tr><td>Поход с егерем</td><td>группа до 6 чел.</td><td>3 000 ₽</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="price-note">При заезде от 3 суток — скидка 10% на проживание. Точную стоимость под ваш формат отдыха уточним в заявке.</p>
+    </div>
+  </section>
+
+  <!-- ПРОЦЕСС -->
+  <section class="section section--muted" id="process">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Как это происходит</p>
+      <h2 class="section__title section__title--center">Бронирование за 5 шагов</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="step__num">1</span>
+          <h3>Выбор формата</h3>
+          <p>Определяетесь: палатка, глэмпинг-домик или стоянка для кемпера — под компанию и бюджет.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">2</span>
+          <h3>Заявка</h3>
+          <p>Оставляете телефон на сайте или пишете в мессенджер — уточняем даты и свободные места.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">3</span>
+          <h3>Предоплата</h3>
+          <p>Бронь фиксируется предоплатой 30% — переводом на карту или в мессенджере.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">4</span>
+          <h3>Заезд</h3>
+          <p>На въезде встречает администратор, показывает территорию и помогает разместиться.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">5</span>
+          <h3>Отдых</h3>
+          <p>Баня, мангал, лодки и лес — весь сервис кемпинга уже включён в стоимость места.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Отзывы гостей</p>
+      <h2 class="section__title section__title--center">Что говорят те, кто уже приезжал</h2>
+      <div class="rating-summary">
+        <span class="rating-summary__num">4.8</span>
+        <div>
+          <div class="rating-summary__stars">★★★★★</div>
+          <p>на основе отзывов гостей в сезоне</p>
+        </div>
+      </div>
+      <div class="grid grid--3 reviews-grid">
+        <div class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>«Ставили палатку три ночи подряд, ни разу не пожалели. Озеро чистое, дрова продаются на месте, до туалета и душа идти минуту».</p>
+          <span class="review__author">Игорь М.</span>
+        </div>
+        <div class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>«Брали домик глэмпинга на выходные с ребёнком — тепло, уютно, кровати нормальные. Баня после купания в озере — отдельный кайф».</p>
+          <span class="review__author">Светлана К.</span>
+        </div>
+        <div class="review">
+          <div class="review__stars">★★★★☆</div>
+          <p>«Приезжали на трейлере, стоянка с электричеством — то что нужно. Единственное, хотелось бы больше розеток у мангальной зоны».</p>
+          <span class="review__author">Дмитрий В.</span>
+        </div>
+        <div class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>«Отправляли детей в поход с егерем — вернулись довольные, с полной корзиной черники. Территория закрытая, спокойно отпускать одних».</p>
+          <span class="review__author">Анна Р.</span>
+        </div>
+        <div class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>«Компанией на СУПах катались весь вечер, потом мангал и баня. Место тихое, соседей почти не слышно — то, что искали».</p>
+          <span class="review__author">Павел С.</span>
+        </div>
+        <div class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>«Второй год подряд снимаем беседку с мангалом на день рождения — большой стол, крыша на случай дождя, всё продумано».</p>
+          <span class="review__author">Ольга Н.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--muted" id="faq">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Вопросы и ответы</p>
+      <h2 class="section__title section__title--center">Часто спрашивают</h2>
+      <div class="faq">
+        <details class="faq__item">
+          <summary>Как далеко кемпинг от Санкт-Петербурга?</summary>
+          <p>Территория находится в Приозерском районе Ленинградской области, около 110 км от города — на машине это примерно полтора-два часа в зависимости от трассы.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Нужно ли бронировать заранее?</summary>
+          <p>В будни свободные места обычно есть без брони. На выходные и в высокий сезон (июнь–август) рекомендуем бронировать минимум за 3–5 дней.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Можно ли приехать со своей палаткой и без ничего не покупать?</summary>
+          <p>Да, вы оплачиваете только место. Дрова, прокат снаряжения, баню и лодки берёте по желанию — это отдельные услуги.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Есть ли на территории душ и туалет?</summary>
+          <p>Да, тёплый душ и чистые туалеты работают на территории круглосуточно, они бесплатны для всех гостей кемпинга.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Можно ли с собакой?</summary>
+          <p>Да, с животными на поводке — заранее предупредите об этом при бронировании, чтобы подобрать подходящее место.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Как оплатить и можно ли вернуть предоплату?</summary>
+          <p>Предоплата 30% принимается переводом на карту или в мессенджере. При отмене менее чем за 48 часов до заезда предоплата не возвращается.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФОРМА + КАРТА -->
+  <section class="section" id="form">
+    <div class="container form-section">
+      <div class="form-col">
+        <p class="eyebrow">Бронирование</p>
+        <h2 class="section__title">Оставьте заявку — перезвоним и подберём место</h2>
+        <p class="form-col__lead">Укажите имя и телефон, а в комментарии — желаемые даты и формат отдыха. Ответим в течение 15 минут в рабочее время.</p>
+        <form id="leadForm" class="form">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="form__row">
+            <label>Имя
+              <input type="text" name="name" placeholder="Как к вам обращаться" required>
+            </label>
+            <label>Телефон
+              <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+            </label>
+          </div>
+          <label>Комментарий
+            <textarea name="comment" rows="3" placeholder="Даты, формат отдыха, количество человек"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+          <p class="form__note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой обработки персональных данных</a>.</p>
+        </form>
+      </div>
+      <div class="map-col">
+        <iframe
+          src="https://yandex.ru/map-widget/v1/?ll=30.400000%2C61.030000&z=11"
+          width="100%" height="100%" frameborder="0" loading="lazy"
+          title="Кемпинг Тихий Берег на карте"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- КОНТАКТЫ + FOOTER -->
+<footer class="footer" id="contacts">
+  <div class="container footer__inner">
+    <div class="footer__col">
+      <a href="#top" class="logo logo--footer">Тихий <span>Берег</span></a>
+      <p>Кемпинг у озера в Приозерском районе Ленинградской области. Палатки, глэмпинг, кемперная стоянка, баня.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Контакты</h4>
+      <p><a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+      <p><a href="mailto:info@tihiybereg-camping.ru">info@tihiybereg-camping.ru</a></p>
+      <p>Ленинградская область, Приозерский р-н, оз. Сосновое (координаты уточняются)</p>
+    </div>
+    <div class="footer__col">
+      <h4>Соцсети</h4>
+      <p><a href="https://t.me/tihiybereg_camping" target="_blank" rel="noopener">Telegram</a></p>
+      <p><a href="https://vk.com/tihiybereg_camping" target="_blank" rel="noopener">ВКонтакте</a></p>
+    </div>
+    <div class="footer__col">
+      <h4>Информация</h4>
+      <p><a href="privacy.html">Политика конфиденциальности</a></p>
+      <p>Время работы ресепшена: 8:00–22:00 ежедневно</p>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>© <span id="year"></span> Кемпинг «Тихий Берег». Все права защищены.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/79001234567" class="fab fab--wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5c1.5.9 3.3 1.5 5.2 1.5 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.7 0-3.3-.5-4.6-1.3l-.3-.2-3 .9.9-2.9-.2-.3C4 15 3.5 13.5 3.5 12c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.8 8.5-8.5 8.5zm4.6-6.4c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.3.4-.4.1-.1.2-.2.2-.4.1-.2 0-.3 0-.4-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.4.5.2 1 .4 1.3.5.5.2 1 .1 1.4.1.4-.1 1.3-.5 1.5-1 .2-.5.2-.9.1-1z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
